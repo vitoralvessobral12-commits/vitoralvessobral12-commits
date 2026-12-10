@@ -12,9 +12,9 @@ Desenvolvedor Full Stack em formação, de Sobral (CE).
 
 ### Sobre mim
 
-- 🎓 Técnico em Desenvolvimento de Sistemas no **SENAI Sobral**
+- 🎓 Cursando Técnico em Desenvolvimento de Sistemas no **SENAI Sobral**
 - 💻 Trabalho com **React, Node.js, Express e MySQL**
-- 🛠️ Já desenvolvi sistemas para clientes reais: cardápio digital com pedidos, delivery e gestão de arena de robôs
+- 🛠️ Criando sistemas para negócios locais: cardápio digital com pedidos, delivery e gestão de arena de robôs
 - 🎯 Busco uma vaga de **estágio** e projetos **freelance**
 
 ### Projetos em destaque
@@ -23,12 +23,20 @@ Desenvolvedor Full Stack em formação, de Sobral (CE).
 |---|---|---|
 | [**Macaco Grelhado**](https://github.com/vitoralvessobral12-commits/macaco-grelhado) | Sistema de pedidos para restaurante: landing page, cardápio com carrinho, painel da loja e API com acompanhamento do pedido | React, TypeScript, Node.js, MySQL |
 | [**Game-Bots**](https://github.com/vitoralvessobral12-commits/Game-Bots) | Sistema da arena de robôs: clientes, atendentes, robôs, partidas e ranking | React, Express, MySQL |
-| [**E-commerce**](https://github.com/vitoralvessobral12-commits/Projeto-Front-End) | Loja virtual criada com React | React, Vite |
+| [**E-commerce**](https://github.com/vitoralvessobral12-commits/Projeto-Front-End) | Projeto pessoal de estudo: loja virtual criada com React | React, Vite |
 
-### Linguagens mais usadas
+### Tecnologias
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitoralvessobral12-commits&layout=compact&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ### Contato
